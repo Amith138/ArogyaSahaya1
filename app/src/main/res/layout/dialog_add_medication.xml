@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/et_medicine_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Medicine Name"
+            android:textSize="20sp"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/et_dosage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Dosage (e.g., 1 tablet)"
+            android:textSize="20sp"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select Times:"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/cb_morning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Morning"
+            android:textSize="20sp"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btn_morning_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="08:00"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/cb_afternoon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Afternoon"
+            android:textSize="20sp"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btn_afternoon_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="14:00"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/cb_night"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Night"
+            android:textSize="20sp"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/btn_night_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="21:00"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arogya Sahaya Local</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_pills">Pills</string>
+    <string name="nav_vitals">Vitals</string>
+    <string name="nav_asha">ASHA</string>
+    <string name="nav_emergency">Emergency</string>
+    
+    <!-- Home -->
+    <string name="welcome">Welcome to Arogya Sahaya!</string>
+    
+    <!-- Pills -->
+    <string name="add_medication">Add Medication</string>
+    <string name="medicine_name">Medicine Name</string>
+    <string name="dosage">Dosage</string>
+    
+    <!-- Vitals -->
+    <string name="add_vital_log">Add Vital Log</string>
+    <string name="blood_pressure">Blood Pressure</string>
+    <string name="heart_rate">Heart Rate</string>
+    
+    <!-- ASHA -->
+    <string name="add_event">Add Event</string>
+    <string name="event_name">Event Name</string>
+    <string name="location">Location</string>
+    
+    <!-- Emergency -->
+    <string name="sos">SOS</string>
+    <string name="call_emergency">Call Emergency</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="@string/nav_home" />
+    
+    <item
+        android:id="@+id/nav_pills"
+        android:icon="@drawable/ic_pill"
+        android:title="@string/nav_pills" />
+    
+    <item
+        android:id="@+id/nav_vitals"
+        android:icon="@drawable/ic_vitals"
+        android:title="@string/nav_vitals" />
+    
+    <item
+        android:id="@+id/nav_asha"
+        android:icon="@drawable/ic_calendar"
+        android:title="@string/nav_asha" />
+    
+    <item
+        android:id="@+id/nav_emergency"
+        android:icon="@drawable/ic_emergency"
+        android:title="@string/nav_emergency" />
+</menu>
